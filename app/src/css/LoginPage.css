@@ -1,0 +1,91 @@
+/* Page background */
+body {
+    background: rgb(173, 174, 179);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Main form container */
+.form {
+    background: rgb(255, 255, 255);
+    padding: 2rem;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Title section */
+.form h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #000000;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.form p {
+    margin-top: 4px;
+    color: #666;
+    text-align: center;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    color: #333;
+    margin-top: 1rem;
+    display: block;
+}
+
+/* Input wrapper */
+.InputBox {
+    margin: 0.5rem 0 1rem 0;
+}
+
+/* Inputs */
+.InputBox input {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #929191;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+}
+
+.InputBox input:focus {
+    border-color: #6a5acd;
+    box-shadow: 0 0 4px rgba(106, 90, 205, 0.4);
+}
+
+/* Button container */
+.Button {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1.5rem;
+}
+
+.Button#submit{ 
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Buttons */
+.Button button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #6a5acd;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.Button button:hover {
+    background: #5848c2;
+}
